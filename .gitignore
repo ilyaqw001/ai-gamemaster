@@ -1,0 +1,12 @@
+node_modules/
+dist/
+dist-ssr/
+*.log
+sessions/
+active_session.json
+chat_log.json
+widget_state.json
+world_state.json
+.vscode/
+.idea/
+.DS_Store
